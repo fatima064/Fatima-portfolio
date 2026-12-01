@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fatima Faheem | Data Analyst &amp; Cybersecurity Enthusiast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Particle Network Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- CSS Animated Background -->
+  <div class="bg-animation">
+    <div class="grid-overlay"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#" class="logo">Fatima<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero-blob blob-1"></div>
+  <div class="hero-blob blob-2"></div>
+  <section class="hero" id="about">
+    <div class="hero-content fade-up">
+      <h1>Hi, I'm <span>Fatima Faheem</span></h1>
+      <h2>Data Analyst &amp; Cybersecurity Enthusiast</h2>
+      <p class="summary">
+        Passionate about turning raw structured data into actionable business insights
+        and building secure, reliable network architectures and web applications.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="https://drive.google.com/file/d/1cFa09F6VN2kVCJ1ajKQ0GEgggBctX4Dd/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-resume">View Resume</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Expertise Section -->
+  <section class="expertise-section" id="skills">
+    <div class="expertise-header">
+      <h2 class="expertise-title">Technical Skills</h2>
+      <div class="expertise-bar"></div>
+    </div>
+
+   <div class="expertise-grid">
+      <div class="expertise-card">
+        <h3 class="category-heading">Data &amp; Analytics</h3>
+        <div class="skill-pills">
+          <span class="skill-pill"><i class="devicon-azuresqldatabase-plain colored"></i>SQL Queries</span>
+          <span class="skill-pill"><i class="devicon-python-plain colored"></i>Python (Pandas)</span>
+          <span class="skill-pill"><i class="pill-dot"></i>Power BI</span>
+          <span class="skill-pill"><i class="pill-dot"></i>Excel</span>
+          <span class="skill-pill"><i class="devicon-pandas-plain colored"></i>Data Cleaning</span>
+          <span class="skill-pill"><i class="pill-dot"></i>Data Visualization</span>
+        </div>
+      </div>
+
+      <div class="expertise-card">
+        <h3 class="category-heading">Cybersecurity &amp; Networking</h3>
+        <div class="skill-pills">
+          <span class="skill-pill"><i class="devicon-linux-plain colored"></i>Nmap</span>
+          <span class="skill-pill"><i class="pill-dot"></i>Wireshark</span>
+          <span class="skill-pill"><i class="pill-dot"></i>Cisco Packet Tracer</span>
+          <span class="skill-pill"><i class="pill-dot"></i>Network Security</span>
+          <span class="skill-pill"><i class="pill-dot"></i>VLANs &amp; Routing</span>
+          <span class="skill-pill"><i class="pill-dot"></i>Packet Inspection</span>
+        </div>
+      </div>
+
+      <div class="expertise-card">
+        <h3 class="category-heading">Web, Design &amp; Tools</h3>
+        <div class="skill-pills">
+          <span class="skill-pill"><i class="devicon-html5-plain colored"></i>HTML5 &amp; CSS3</span>
+          <span class="skill-pill"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+          <span class="skill-pill"><i class="devicon-flask-original colored"></i>Flask &amp; REST APIs</span>
+          <span class="skill-pill"><i class="devicon-mongodb-plain colored"></i>MongoDB &amp; SQLite</span>
+          <span class="skill-pill"><i class="devicon-figma-plain colored"></i>Figma &amp; Canva</span>
+          <span class="skill-pill"><i class="devicon-github-original"></i>GitHub &amp; VS Code</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cert-strip">
+      <strong>Certifications:</strong>
+      <span>Data Visualization with Power BI</span> •
+      <span>Data Analysis Using Excel</span> •
+      <span>Cisco Networking Basics</span>
+    </div>
+  </section>
+
+  <!-- Projects Section with Sliding Category Tabs -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <!-- Sliding Filter Buttons -->
+    <div class="tabs-wrapper">
+      <div class="tabs" role="tablist">
+        <div class="tab-slider" id="tabSlider"></div>
+        <button class="tab-btn active" data-filter="all">All</button>
+        <button class="tab-btn" data-filter="data">Data Analysis</button>
+        <button class="tab-btn" data-filter="web">Web Dev</button>
+        <button class="tab-btn" data-filter="uiux">UI/UX</button>
+        <button class="tab-btn" data-filter="others">Cybersecurity & Networking</button>
+      </div>
+    </div>
+
+    
+    <!-- Project Cards -->
+    <div class="projects-grid">
+      <article class="project-card" data-category="data">
+          <div class="project-thumb">
+    <img src="AuditLens.png" alt="AuditLens – Financial Risk Dashboard" />
+  </div>
+        <span class="category-pill">Data Analysis</span>
+        <h3>AuditLens – Financial Risk Dashboard</h3>
+        <div class="tech-stack">
+          <span>SQL</span><span>MS Excel</span><span>Visualization</span><span>Data Cleaning</span>
+        </div>
+        <a href="https://github.com/fatima064/AuditLens-Financial-Transaction-Risk-Analysis-Dashboard" class="project-link">GitHub Repository →</a>
+      </article>
+
+      <article class="project-card" data-category="data">
+        <div class="project-thumb">
+    <img src="ecommerce.png" alt="E-Commerce Sales & Customer Analytics" />
+  </div>
+        <span class="category-pill">Data Analysis</span>
+        <h3>E-Commerce Sales &amp; Customer Analytics</h3>
+        <div class="tech-stack">
+          <span>SQL</span><span>MS Excel</span><span>KPI Modeling</span>
+        </div>
+        <a href="https://github.com/fatima064/E-commerce-Sales-Customer-Analytics-Dashboard" class="project-link">GitHub Repository →</a>
+      </article>
+
+      <article class="project-card" data-category="data">
+        <div class="project-thumb">
+    <img src="studentdata.png" alt="Student Performance Analyzer" />
+  </div>
+        <span class="category-pill">Data Analysis</span>
+        <h3>Student Performance Analyzer</h3>
+        <div class="tech-stack">
+          <span>Python</span><span>Pandas</span><span>SQL</span><span>Flask</span><span>HTML/CSS</span>
+        </div>
+        <a href="https://github.com/fatima064/Student-Performance-Analyzer" class="project-link">GitHub Repository →</a>
+      </article>
+
+      <article class="project-card" data-category="web">
+        <div class="project-thumb">
+    <img src="Expense tracker.png" alt="TrekMate mobile app UI mockup" />
+  </div>
+        <span class="category-pill">Web Dev</span>
+        <h3>Expense Tracker</h3>
+        <div class="tech-stack">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        </div>
+        <a href="https://fatima064.github.io/Expense-tracker/" class="project-link">Live Site →</a>
+      </article>
+
+        <article class="project-card" data-category="web">
+        <div class="project-thumb">
+    <img src="music.png" alt="TrekMate mobile app UI mockup" />
+  </div>
+        <span class="category-pill">Web Dev</span>
+        <h3>Music Player</h3>
+        <div class="tech-stack">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        </div>
+        <a href="https://fatima064.github.io/Music-Player/" class="project-link">Live Site →</a>
+      </article>
+
+      <article class="project-card" data-category="uiux">
+        <div class="project-thumb">
+    <img src="trekmate.png" alt="TrekMate mobile app UI mockup" />
+  </div>
+        <span class="category-pill">UI/UX</span>
+        <h3>TrekMate </h3>
+        <div class="tech-stack">
+          <span>Figma</span><span>Prototyping</span><span>UI Design</span><span>Visual Design</span>
+        </div>
+        <a href="https://www.figma.com/proto/yrqVcl6upnaBkgatbxNHGx/TREK-WEB-APP?node-id=1-2&t=3pGAd2mRJltSgudd-1&starting-point-node-id=1%3A2" class="project-link">View Prototype →</a>
+      </article>
+
+      <article class="project-card" data-category="uiux">
+        <div class="project-thumb">
+    <img src="dinefly.png" alt="DineFly mobile app UI mockup" />
+  </div>
+        <span class="category-pill">UI/UX</span>
+        <h3>DineFly</h3>
+        <div class="tech-stack">
+          <span>Figma</span><span>Prototyping</span><span>UI Design</span><span>Creativity</span>
+        </div>
+        <a href="https://www.figma.com/proto/PBveFRETKCoXRTrIHSwtQ0/Food-Delivery-App?node-id=2-8&t=6XvW9jhCeBgNuTab-1" class="project-link">View Prototype →</a>
+      </article>
+
+      <article class="project-card" data-category="uiux">
+        <div class="project-thumb">
+    <img src="3D COROUSEL.png" alt="TrekMate mobile app UI mockup" />
+  </div>
+        <span class="category-pill">UI/UX</span>
+        <h3>3D carousel(Website design)</h3>
+        <div class="tech-stack">
+          <span>Figma</span><span>Animations</span><span>UI Design</span><span>Creativity</span>
+        </div>
+        <a href="https://www.figma.com/proto/h1vbQzhEZAaG59Dq8HCNBF/Smoothie-Website?node-id=1-2&t=2O6g34tqyQmGC9Ud-1" class="project-link">View Prototype →</a>
+      </article>
+
+      <article class="project-card" data-category="others">
+        <div class="project-thumb">
+    <img src="Secure network design.png" alt="Secure Network Design" />
+  </div>
+        <span class="category-pill">Cybersecurity &amp; Networking</span>
+        <h3>Secure Network Design </h3>
+        <div class="tech-stack">
+          <span>Cisco Packet Tracer</span><span>VLANs</span><span>Security</span><span>Routing</span>
+        </div>
+        <a href="https://github.com/fatima064/Secure-network-design-using-cisco-packet-tracer" class="project-link">GitHub Repository →</a>
+      </article>
+
+      <article class="project-card" data-category="others">
+        <div class="project-thumb">
+    <img src="network scann.png" alt="Network Scanning & Traffic Analysis" />
+  </div>
+        <span class="category-pill">Cybersecurity &amp; Networking</span>
+        <h3>Network Scanning &amp; Traffic Analysis</h3>
+        <div class="tech-stack">
+          <span>Nmap</span><span>Wireshark</span><span>TCP/IP</span><span>HTTP</span>
+        </div>
+        <a href="https://github.com/fatima064/Network-Scanning-Traffic-Analysis" class="project-link">GitHub Repository →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Experience & Education Section -->
+  <section class="section" id="experience">
+    <h2 class="section-title">Experience &amp; Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="date">Jan 2025 – Jul 2025</span>
+        <h3>Visual Content Creator — PhysicsWallah, Noida</h3>
+        <p>Collaborated with developers and SMEs to design AI-assisted educational content and digital learning assets.</p>
+      </div>
+
+      <div class="timeline-item">
+        <span class="date">May 2024 – Jul 2024</span>
+        <h3>Software Developer Intern — Remote State Services, Noida</h3>
+        <p>Built responsive web interfaces using HTML, CSS, and JavaScript, and integrated REST APIs for dynamic content.</p>
+      </div>
+
+      <div class="timeline-item">
+        <span class="date">2025 – 2027 (Pursuing)</span>
+        <h3>M.Sc. Computer Science — SRM University, Kattankulathur</h3>
+        <p>Current CGPA: 9.16 / 10</p>
+      </div>
+
+      <div class="timeline-item">
+        <span class="date">2022 – 2025</span>
+        <h3>Bachelor of Computer Applications (BCA) — Christ Deemed To Be University</h3>
+        <p>Graduated with 7.13 / 10 CGPA</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Footer -->
+  <footer class="footer" id="contact">
+    <h2>Let's Connect</h2>
+    <p>Open to Data Analyst, SOC / Cybersecurity, and IT roles.</p>
+    <div class="contact-links">
+      <a href="mailto:fatimafaheem064@gmail.com">fatimafaheem064@gmail.com</a>
+      <span>•</span>
+      <a href="https://www.linkedin.com/in/fatima-faheem064/" target="_blank">LinkedIn</a>
+      <span>•</span>
+      <a href="https://github.com/fatima064" target="_blank">GitHub</a>
+    </div>
+    <p class="copyright">© 2026 Fatima Faheem.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
